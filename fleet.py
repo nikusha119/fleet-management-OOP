@@ -3,7 +3,7 @@ class Fleet:
         self.vehicles = []
 
     def add_vehicle(self, vehicle):
-        self.vehicles.appent(vehicle)
+        self.vehicles.append(vehicle)
 
     def fleet_status(self):
         for vehicle in self.vehicles:
